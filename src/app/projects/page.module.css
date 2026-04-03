@@ -1,5 +1,6 @@
 .pageHeader {
-  padding: 64px 0 32px;
+  padding-top: 64px;
+  padding-bottom: 32px;
 }
 
 .pageTitle {
@@ -9,7 +10,7 @@
 }
 
 .section {
-  padding: 48px 0;
+  padding-block: 48px;
 }
 
 .featuredProject {
